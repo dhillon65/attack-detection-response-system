@@ -1,0 +1,22 @@
+{
+    "brute_force": {
+        "keyword": "FAILED LOGIN",
+        "threshold": 5,
+        "severity": "High"
+    },
+
+    "port_scan": {
+        "keyword": "PORT_SCAN",
+        "severity": "Medium"
+    },
+
+    "malware": {
+        "keyword": "MALWARE",
+        "severity": "Critical"
+    },
+
+    "powershell": {
+        "keyword": "ENCODED_COMMAND",
+        "severity": "High"
+    }
+}

@@ -1,0 +1,47 @@
+body {
+
+    background: #0b1220;
+    color: white;
+}
+
+.sidebar {
+
+    background: #121b2f;
+
+    min-height: 100vh;
+}
+
+.sidebar a {
+
+    color: white;
+
+    padding: 10px;
+}
+
+.sidebar a:hover {
+
+    background: #1d2d50;
+}
+
+.stat-card {
+
+    background: #17233c;
+
+    color: white;
+
+    border: none;
+
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+
+    transform: scale(1.05);
+}
+
+.card {
+
+    background: #17233c;
+
+    color: white;
+}
